@@ -1,0 +1,302 @@
+[
+    {
+        "partTypeId": 57192,
+        "partTypeName": "110 Volt Accessory Power Outlet",
+        "description": "A 12 volt to 110 volt output accessory power outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 49031,
+        "partTypeName": "110 Volt Accessory Power Outlet Connector",
+        "description": "A connector used with a 110 volt accessory power outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 57194,
+        "partTypeName": "115 Volt Accessory Power Outlet",
+        "description": "A 12 volt to 115 volt output accessory power outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 57193,
+        "partTypeName": "115 Volt Accessory Power Outlet Connector",
+        "description": "A connector used with a 115 volt accessory power outlet.",
+        "application": "UNIVERSAL"
+    },
+    {
+        "partTypeId": 18824,
+        "partTypeName": "12 Volt Accessory Power Outlet",
+        "description": "12 Volt Accessory Power Outlet.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 66083,
+        "partTypeName": "12 Volt Accessory Power Outlet Bezel",
+        "description": "Bezel used for the 12 Volt Accessory Power Outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 54200,
+        "partTypeName": "12 Volt Accessory Power Outlet Bracket",
+        "description": "A bracket used to facilitate the mounting of a 12 volt accessory power outlet.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 54201,
+        "partTypeName": "12 Volt Accessory Power Outlet Cap",
+        "description": "A cap which provides a protective or cosmetic cover for the 12 volt accessory power outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 54727,
+        "partTypeName": "12 Volt Accessory Power Outlet Clip",
+        "description": "A clip / fastener used to hold the 12 volt accessory power outlet in place.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 15809,
+        "partTypeName": "12 Volt Accessory Power Outlet Connector",
+        "description": "An electrical connector used to connect the 12 volt accessory power outlet to the factory wiring harness.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 47206,
+        "partTypeName": "12 Volt Accessory Power Outlet Cover",
+        "description": "A protective / cosmetic cover used to cover the 12 volt accessory power outlet cover.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 47207,
+        "partTypeName": "12 Volt Accessory Power Outlet Housing",
+        "description": "A protective / cosmetic housing used to house the 12 volt accessory power outlet.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 57758,
+        "partTypeName": "12 Volt Accessory Power Outlet Housing Clip",
+        "description": "A clip which helps secure the Power Outlet Retainer Housing to it's mounting point.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 4016,
+        "partTypeName": "12 Volt Accessory Power Outlet Socket",
+        "description": "The socket portion of a 12 volt accessory power outlet assembly.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 57177,
+        "partTypeName": "12 Volt Accessory Power Outlet Splitter",
+        "description": "A device that splits a 12 volt accessory power outlet into multiple outlets.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 52375,
+        "partTypeName": "12 Volt Accessory Power Outlet Wiring Harness",
+        "description": "A wiring harness for a 12 volt accessory power outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 18829,
+        "partTypeName": "12 Volt Accessory Power Pack",
+        "description": "12 Volt Accessory Power Pack.",
+        "application": "UNIVERSAL"
+    },
+    {
+        "partTypeId": 57001,
+        "partTypeName": "12 Volt Accessory Power Plug",
+        "description": "A replacement electrical connector that can be used with 12 volt electrical accessories, which plugs in to a 12 volt accessory power outlet.",
+        "application": "UNIVERSAL"
+    },
+    {
+        "partTypeId": 70771,
+        "partTypeName": "12V Accessory Power Outlet Assembly",
+        "description": "A 12V accessory power outlet and wiring harness for a vehicle.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 60118,
+        "partTypeName": "230 Volt Accessory Power Outlet",
+        "description": "230 Volt Accessory Power Outlet.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 10096,
+        "partTypeName": "3-Way Terminal",
+        "description": "3-Way Terminal.",
+        "application": "UNIVERSAL"
+    },
+    {
+        "partTypeId": 900000,
+        "partTypeName": "350 Rear Clutch Spring Compessor",
+        "description": null,
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 10097,
+        "partTypeName": "4-Way Terminal",
+        "description": "4-Way Terminal.",
+        "application": "UNIVERSAL"
+    },
+    {
+        "partTypeId": 10456,
+        "partTypeName": "4WD Actuator",
+        "description": "An actuator used to engage and disengage a vehicles axles from 2WD to 4WD.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 16084,
+        "partTypeName": "4WD Actuator Cable",
+        "description": "4WD Actuator Cable.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 66110,
+        "partTypeName": "4WD Actuator Clutch Gear Thrust Washer",
+        "description": "Thrust Washer used for the 4WD Actuator Clutch Gear.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 64298,
+        "partTypeName": "4WD Actuator Clutch Shaft",
+        "description": "Shaft that engages with the 4WD Actuator Clutch Sleeve during 4WD operation.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 58631,
+        "partTypeName": "4WD Actuator Clutch Sleeve",
+        "description": "A coupling sleeve that slides along splines on the axle output shaft inside a front differential housing and has perimeter splines that connect it to the driving force of the input shaft when moved into place by the actuator fork, engaging 4WD.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 58630,
+        "partTypeName": "4WD Actuator Clutch Sleeve Shim",
+        "description": "A shim that separates and keeps proper spacing between the 4WD actuator clutch sleeve and the splined shaft that it engages.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 47641,
+        "partTypeName": "4WD Actuator Connector",
+        "description": "4WD Actuator Connector.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 15049,
+        "partTypeName": "4WD Actuator Fork",
+        "description": "A fork used with a 4WD actuator to connect / disconnect a vehicles axles when shifted into 4WD.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 15050,
+        "partTypeName": "4WD Actuator Fork Insert",
+        "description": "4WD Actuator Fork Insert.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 71713,
+        "partTypeName": "4WD Actuator Fork Kit",
+        "description": "A fork kit used with a 4WD actuator to connect / disconnect a vehicles axles when shifted into 4WD.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 60366,
+        "partTypeName": "4WD Actuator Fork Shaft",
+        "description": "Shaft attached to the 4wd Actuator Fork.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 15051,
+        "partTypeName": "4WD Actuator Fork Snap Ring",
+        "description": "4WD Actuator Fork Snap Ring.",
+        "application": "UNIVERSAL_FITTED"
+    },
+    {
+        "partTypeId": 60367,
+        "partTypeName": "4WD Actuator Fork Spring",
+        "description": "Spring used for the 4WD Actuator Fork.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 20900,
+        "partTypeName": "4WD Actuator Housing Cover Gasket",
+        "description": "4WD Actuator Housing Cover Gasket.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 47160,
+        "partTypeName": "4WD Actuator Relay",
+        "description": "4WD Actuator Relay.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 15048,
+        "partTypeName": "4WD Actuator Retaining Clip",
+        "description": "4WD Actuator Retaining Clip.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 16101,
+        "partTypeName": "4WD Actuator Valve",
+        "description": "4WD Actuator Valve.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 21868,
+        "partTypeName": "4WD Actuator Valve Insulator",
+        "description": "4WD Actuator Valve Insulator.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 13981,
+        "partTypeName": "4WD Actuator Wiring Harness",
+        "description": "Wire harness for 4WD actuator to transfer case or to differential.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 59454,
+        "partTypeName": "4WD Axle Actuator Bolt",
+        "description": "Bolt that secures the axle actuator to the drive axle assembly.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 16493,
+        "partTypeName": "4WD Axle Actuator Housing",
+        "description": "Housing that contains the 4WD Axle Actuator.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 64379,
+        "partTypeName": "4WD Axle Actuator Kit",
+        "description": "4WD Axle Actuator Kit.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 59931,
+        "partTypeName": "4WD Axle Actuator Vacuum Hose",
+        "description": "Vacuum Hoses used for the 4WD Actuator.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 15710,
+        "partTypeName": "4WD Control Switch Connector",
+        "description": "4WD Control Switch Connector.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 14757,
+        "partTypeName": "4WD Disconnect",
+        "description": "4WD Disconnect.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 50398,
+        "partTypeName": "4WD Disconnect Block Off Kit",
+        "description": "4WD Disconnect Block Off Kit.",
+        "application": "FITTED"
+    },
+    {
+        "partTypeId": 64380,
+        "partTypeName": "4WD Disconnect Fork",
+        "description": "4WD Disconnect Fork.",
+        "application": "FITTED"
+    }
+]
